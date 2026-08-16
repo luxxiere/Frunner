@@ -6,7 +6,7 @@
 
 ## Key Features
 
-* **Header-Only:** Drop `frunner.hpp` into your project and call `Frunner::ExecuteBase64(...)`.
+* **Header-Only:** Drop `frunner.h` into your project and call `Frunner::ExecuteBase64(...)`.
 * **Multi-Runtime Support:** Native support for C/C++, Rust, Go, and C# (.NET Framework).
 * **Command-Line & PEB Patching:** Real-time patching of `GetCommandLineW` and PEB structures for passing CLI arguments directly to loaded runtimes.
 * **SEH & Exception Tables:** Automatic registration of structured exception tables (`RtlAddFunctionTable`) required by modern runtimes (Rust / Go).
